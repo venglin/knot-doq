@@ -17,14 +17,10 @@ the `knot-resolver` service user.
 ## Demo
 
 Full remote exploitation — the exploit is fired from the attacker box over
-DNS-over-QUIC, and a `knot-resolver` reverse shell is caught on `nc`:
+DNS-over-QUIC, and a `knot-resolver` reverse shell is caught on `nc`
+(click for the full-resolution video):
 
-<!-- Inline player assumes the default branch is `main`; adjust if yours differs.
-     Alternatively, drag knot.mp4 into the GitHub README editor or a release and
-     GitHub will host it and insert a playable link automatically. -->
-<video src="https://raw.githubusercontent.com/venglin/knot-doq/main/knot.mp4" controls muted width="100%"></video>
-
-If the inline player does not load, open [`knot.mp4`](knot.mp4) directly.
+[![Remote DNS-over-QUIC RCE against Knot Resolver 6.3.0](knot.gif)](knot.mp4)
 
 ## What is Knot Resolver
 
